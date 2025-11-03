@@ -1,0 +1,44 @@
+.marqueeRoot {
+  overflow: hidden;
+  width: 100%;
+  background: transparent;
+}
+
+.marqueeTrack {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation-play-state: running;
+  padding: 8px 0;
+}
+
+@keyframes marqueeScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marqueeItem {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.marqueeImg {
+  height: var(--logo-height);
+  width: auto;
+  object-fit: contain;
+  margin-right: 24px;
+  filter: saturate(1) contrast(1.05);
+}
+
+/* Accessibility: stop animation if user prefers reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .marqueeTrack {
+    animation: none !important;
+  }
+}

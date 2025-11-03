@@ -1,0 +1,142 @@
+.interview-root {
+  position: relative;
+  margin-top: 60px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 80px);
+  box-sizing: border-box;
+}
+
+.interview-exit {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  background: transparent;
+  border: 1px solid #e6eef8;
+  border-radius: 8px;
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+  color: #0b1140;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.interview-exit:hover {
+  background: #f0f0ff;
+}
+
+.interview-top {
+  background: var(--color-surface, #f7f5ff);
+  border: 1px solid var(--color-primary-50, #eef2ff);
+  border-radius: 12px;
+  padding: 12px 20px;
+  margin-bottom: 16px;
+  text-align: center;
+  max-width: 90%;
+}
+
+.q-text {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-text, #0b1140);
+  word-wrap: break-word;
+}
+
+.q-loading {
+  color: var(--color-muted, #6b7280);
+}
+
+.interview-body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 1px solid #eef2ff;
+  border-radius: 12px;
+  padding: 8px;
+  min-height: 200px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.interview-video {
+  width: 100%;
+  height: auto;
+  max-width: 480px;
+  border-radius: 12px;
+  background: #000;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+}
+
+.interview-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-outline {
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background: #4f46e5;
+  border: none;
+  color: white;
+}
+.btn-primary:hover {
+  background: #4338ca;
+}
+
+.btn-outline {
+  border: 2px solid #4f46e5;
+  background: transparent;
+  color: #4f46e5;
+}
+ .btn-outline:hover {
+   background: #eef2ff;
+ }
+
+ .interview-timer {
+   margin-top: 0.5rem;
+   font-size: 0.9rem;
+   color: #6b7280;
+   font-weight: 500;
+ }
+ 
+ /* Responsive tweaks for smaller screens */
+@media (max-width: 768px) {
+  .interview-root {
+    margin-top: 40px;
+    padding: 10px;
+  }
+
+  .interview-video {
+    max-width: 90%;
+  }
+
+  .q-text {
+    font-size: 1rem;
+  }
+
+  .btn-primary,
+  .btn-outline {
+    width: 100%;
+    max-width: 180px;
+  }
+
+  .interview-bottom {
+    gap: 10px;
+  }
+}
