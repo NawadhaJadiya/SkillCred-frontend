@@ -1,0 +1,67 @@
+/* InternshipsList.css - stacked job list like the screenshot */
+.internships-root{
+  padding-top: 96px; /* navbar space */
+  padding-bottom: 60px;
+  background: #fbfbf8;
+  min-height: calc(100vh - 96px);
+}
+
+.internships-inner{
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.internships-title{
+  font-size: 28px;
+  margin: 6px 0 10px;
+  color: #0b1140;
+}
+.internships-sub{
+  color: #6b7280;
+  margin-bottom: 18px;
+  max-width: 820px;
+}
+
+/* the stacked job cards */
+.jobs-stack{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.jobs-item{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  background:#fff;
+  border:1px solid #eef2f7;
+  border-radius:8px;
+  padding:18px;
+  box-shadow: 0 6px 20px rgba(13,18,41,0.04);
+}
+
+.jobs-left{ flex:1; padding-right:18px; }
+.company-line{ font-size:14px; color:#0b1140; margin-bottom:6px; display:flex; gap:6px; align-items:center; }
+.company-name{ font-weight:700; }
+.job-title{ display:block; color:#0b61d8; font-weight:700; margin-bottom:8px; text-decoration:none; }
+.job-meta{ color:#6b7280; font-size:13px; }
+
+/* right column */
+.jobs-right{ width:120px; display:flex; justify-content:flex-end; }
+.apply-btn{
+  background:#6d28d9;
+  color:white;
+  border:none;
+  padding:10px 14px;
+  border-radius:6px;
+  font-weight:700;
+  cursor:pointer;
+}
+.apply-btn:hover{ background:#6d28d9; }
+
+/* responsive */
+@media (max-width:900px){
+  .jobs-item{ flex-direction:column; align-items:flex-start; gap:10px; }
+  .jobs-right{ width:100%; display:flex; justify-content:flex-end; }
+}
